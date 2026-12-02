@@ -14,7 +14,7 @@ export const SITE = {
     limits: "0xe611685cBB2fFb9A635DD415fC5C63E79FF4c572" as `0x${string}` | "",
     feeVault: "0xBb7efc1567D33F283C119F3E0D640F84612A9af0" as `0x${string}` | "",
     /** The $LIMIT token, once launched on Montra. */
-    token: "" as `0x${string}` | "",
+    token: "0x4a003af06989015abe537c0eb2c68f71852bed6b" as `0x${string}` | "",
   },
   /** Block Limits was deployed at. */
   deployBlock: 15495246,
