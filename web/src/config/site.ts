@@ -11,13 +11,13 @@ export const SITE = {
 
   /** On-chain addresses on Elysium mainnet (chain 99901). Empty = not deployed yet. */
   addresses: {
-    limits: "" as `0x${string}` | "",
-    feeVault: "" as `0x${string}` | "",
+    limits: "0xe611685cBB2fFb9A635DD415fC5C63E79FF4c572" as `0x${string}` | "",
+    feeVault: "0xBb7efc1567D33F283C119F3E0D640F84612A9af0" as `0x${string}` | "",
     /** The $LIMIT token, once launched on Montra. */
     token: "" as `0x${string}` | "",
   },
-  /** Block the router was deployed at (for reading its swap history). */
-  deployBlock: 0,
+  /** Block Limits was deployed at. */
+  deployBlock: 15495246,
 
   /** ElyNames on Elysium, for showing names next to wallets. */
   elyNames: {
